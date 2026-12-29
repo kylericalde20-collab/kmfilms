@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KM Films Production (Demo)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+<div id="loader">
+  <div class="reels"><i></i><i></i></div>
+  <img src="assets/logo.png" alt="KM Films Production">
+  <div class="bar"><span id="loadBar"></span></div>
+  <small id="loadPct">0%</small>
+</div>
+
+<div id="progress"></div>
+<header>
+  <a href="#home" class="brand"><img src="assets/logo.png" alt="KM Films"></a>
+  <nav id="nav"><b id="pill"></b><a href="#home">Home</a><a href="#services">Services</a><a href="#book">Book</a><a href="#rewards">Rewards</a></nav>
+  <a href="#track" class="btn small">Track booking</a>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="emblem" id="emblem">
+    <svg viewBox="0 0 240 240" aria-hidden="true">
+      <defs><path id="ring" d="M120,120m-93,0a93,93 0 1,1 186,0a93,93 0 1,1 -186,0"/></defs>
+      <circle cx="120" cy="120" r="111" class="o"/><circle cx="120" cy="120" r="74" class="in"/>
+      <g class="spin"><text><textPath href="#ring" textLength="580">• PHOTO AND FILM • KM FILMS PRODUCTION</textPath></text></g>
+      <g transform="translate(120 120)">
+        <g class="reel" style="transform-origin:-23px -33px"><circle cx="-23" cy="-33" r="22" fill="#fff"/><g fill="#000"><circle cx="-23" cy="-47" r="5"/><circle cx="-10" cy="-37" r="5"/><circle cx="-15" cy="-22" r="5"/><circle cx="-31" cy="-22" r="5"/><circle cx="-36" cy="-37" r="5"/><circle cx="-23" cy="-33" r="3"/></g></g>
+        <g class="reel" style="transform-origin:20px -36px"><circle cx="20" cy="-36" r="18" fill="#fff"/><g fill="#000"><circle cx="20" cy="-47" r="4"/><circle cx="30" cy="-39" r="4"/><circle cx="26" cy="-27" r="4"/><circle cx="14" cy="-27" r="4"/><circle cx="10" cy="-39" r="4"/><circle cx="20" cy="-36" r="2.5"/></g></g>
+        <rect x="-36" y="-8" width="64" height="48" rx="6" fill="#fff"/><path d="M29 16L55-3v39z" fill="#fff"/><path d="M-36 26l-18 11 4 7 18-9z" fill="#fff"/>
+        <text x="-6" y="28" class="f">F</text>
+      </g>
+    </svg>
+  </div>
+  <h1><span>Your day,</span><span>framed to keep.</span></h1>
+  <p class="muted">Photo and film coverage for the events you will rewatch.</p>
+  <div class="row"><a href="#book" class="btn magnet">Book a date</a><a href="#services" class="btn ghost magnet">See services</a></div>
+  <aside class="live">
+    <small><em></em> Sample shoot plan</small>
+    <strong id="liveTitle">Wedding</strong>
+    <span id="liveSub" class="muted">Ceremony → Reception</span>
+    <div class="bar"><span id="liveBar"></span></div>
+  </aside>
+</section>
+
+<section id="about" class="split">
+  <div class="view reveal" id="view1">
+    <canvas class="scene" data-scene="0"></canvas>
+    <div class="hud"><span class="rec">● REC</span><span class="tc">00:00:00:00</span><i></i></div>
+  </div>
+  <h2 class="words">Made for the moments you only get once, and want to watch again and again.</h2>
+</section>
+
+<section id="services">
+  <div class="head reveal">
+    <div><small class="muted">Services</small><h2>Pick what we are shooting.</h2></div>
+    <div class="arrows"><button data-slide="-1" aria-label="Previous">‹</button><button data-slide="1" aria-label="Next">›</button></div>
+  </div>
+  <div class="slider" id="slider"></div>
+</section>
+
+<section id="process" class="light">
+  <div class="head reveal"><h2>From first call<br>to final cut.</h2><p>Scroll to roll the film.</p></div>
+  <div class="strip"><div class="track" id="strip">
+    <article><b>01</b><h3>Book</h3><p>Choose a package and a date.</p></article>
+    <article><b>02</b><h3>Plan</h3><p>Share your venue, schedule and must-have shots.</p></article>
+    <article><b>03</b><h3>Shoot</h3><p>Photo and film coverage on your day.</p></article>
+    <article><b>04</b><h3>Edit</h3><p>Selecting, color grading and cutting.</p></article>
+    <article><b>05</b><h3>Deliver</h3><p>Your photos and film, ready to keep.</p></article>
+  </div></div>
+  <div class="stats reveal">
+    <div><strong data-count="5">0</strong><span>event types</span></div>
+    <div><strong data-count="15">0</strong><span>packages</span></div>
+    <div><strong data-count="2">0</strong><span>formats: photo and film</span></div>
+  </div>
+</section>
+
+<section id="why" class="split">
+  <div>
+    <h2 class="reveal">Built around<br>your day.</h2>
+    <ul id="acc">
+      <li class="on"><button>Photo and film together</button><p>Stills and motion covered in one booking.</p><i></i></li>
+      <li><button>Coverage that fits</button><p>From a short ceremony to prenup plus the whole day.</p><i></i></li>
+      <li><button>Follow your booking</button><p>Use your booking code to see each step.</p><i></i></li>
+    </ul>
+  </div>
+  <div class="view reveal"><canvas class="scene" id="whyScene" data-scene="1"></canvas><div class="hud"><span class="rec">● REC</span><span class="tc">00:00:00:00</span><i></i></div></div>
+</section>
+
+<section id="book">
+  <div class="head reveal"><div><small class="muted">Booking</small><h2 id="svcName">Wedding</h2></div></div>
+  <div class="chips" id="chips"></div>
+  <div class="booking">
+    <div id="packs"></div>
+    <div>
+      <div class="month"><button id="prev" aria-label="Previous month">‹</button><b id="monthName"></b><button id="next" aria-label="Next month">›</button></div>
+      <div class="cal" id="cal"></div>
+      <p id="summary">Pick a date.</p>
+      <button class="btn wide" id="confirm" disabled>Confirm booking</button>
+    </div>
+  </div>
+</section>
+
+<section id="track">
+  <div class="head reveal"><div><small class="muted">Booking tracker</small><h2>Every shoot,<br>followed to delivery.</h2></div></div>
+  <form id="trackForm"><input id="code" value="KMF-DEMO" aria-label="Booking code"><button class="btn">Track</button></form>
+  <p id="trackInfo" class="muted">Try the sample code, or use the one you get after booking.</p>
+  <ol id="timeline"><li>Booked</li><li>Confirmed</li><li>Shoot day</li><li>Editing</li><li>Delivered</li></ol>
+  <button class="btn ghost small" id="advance">Demo: move to next step</button>
+</section>
+
+<section id="rewards">
+  <div class="head reveal"><div><small class="muted">Rewards</small><h2>Your loyalty card.</h2><p class="muted">Each booking punches a stamp. Tap the card to flip it.</p></div></div>
+  <div class="stage reveal">
+    <div class="tilt" id="tilt">
+      <div class="card" id="card" tabindex="0" role="button" aria-label="Flip loyalty card">
+        <div class="face front">
+          <img src="assets/logo.png" alt="">
+          <span class="tag">LOYALTY CARD</span>
+          <div class="meter"><b id="count">0</b><small>/ 5 stamps</small></div>
+          <span class="holder">DEMO MEMBER</span>
+          <i class="sheen"></i>
+        </div>
+        <div class="face back">
+          <div class="holes"></div>
+          <div class="stamps" id="stamps"></div>
+          <p>5 stamps unlock a sample reward</p>
+          <div class="holes"></div>
+          <i class="sheen"></i>
+        </div>
+      </div>
+    </div>
+    <div class="row"><button class="btn" id="stamp">Add a stamp (demo)</button><button class="btn ghost" id="redeem" disabled>Redeem reward</button><button class="btn ghost" id="reset">Reset</button></div>
+  </div>
+</section>
+</main>
+
+<footer><img src="assets/logo.png" alt=""><p class="muted">Demo website. Bookings, stamps and rewards are samples saved only in this browser.</p></footer>
+<div id="toast" role="status"></div>
+<canvas id="fx"></canvas>
+<script src="app.js"></script>
+</body>
+</html>
